@@ -1,0 +1,25 @@
+Tài khoản admin
+Tài khoản : ledung2632003@gmail.com
+Mật khẩu  : 123456
+
+Tài khoản khách hang 
+Tài khoản : customer
+Mật khẩu  : 123456
+
+thông tin thanh toán VNPAY
+
+STK : 9704198526191432198
+
+Người Thụ hưởng : NGUYEN VAN A
+
+Hạn thẻ : 07/15
+
+OTP :123456
+
+thông tin sản phẩm demo
+
+Tên sản phẩm : Nike jordan cổ thấp nữ
+
+Giá : 1900000
+
+Số lượng : 50
